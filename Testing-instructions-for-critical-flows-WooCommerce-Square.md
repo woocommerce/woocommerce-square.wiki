@@ -702,3 +702,30 @@ The selected theme (Dark or Light) should be applied to the Cash App Pay button 
 
 ---
 
+### Cash App Pay Setting > Cash App Pay Button Shape
+
+**Test Steps:**
+
+1. Goto WP Dashboard
+2. Goto WooCommerce > Payments > Cash App Pay (Square)
+3. Select Dark or Light
+4. Save Changes
+
+**Expected Result:**
+The selected button shape (Semiround, Round) should be applied to the Cash App Pay button on the checkout page.
+
+<details>
+  <summary>Round button shape - Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/5d8afceb-7bf1-4aaa-b120-0e9081330b49)
+
+</details>
+
+<details>
+  <summary>SemiRound button shape - Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/d638a229-c06d-4f34-b01e-3e30c3945bb9)
+
+</details>
+
+---
