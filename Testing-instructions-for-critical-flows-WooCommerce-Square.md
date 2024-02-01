@@ -810,6 +810,7 @@ If the Cash App is configured to be available only for customers in the USA, it 
 
 
 **Test Steps**
+
 1. Open an order made through Square from WooCommerce > Orders
 2. Click on the Refund button
 3. Enter the refund amount and a reason(optional)
@@ -818,6 +819,7 @@ If the Cash App is configured to be available only for customers in the USA, it 
 6. Cross verify the refund amount and message in the Square Dashboard under Transactions.
 
 **Expected Result**
+
 The refund process for orders paid through the Cash app pay (square) payment gateway can be initiated successfully.
 
 <details>
