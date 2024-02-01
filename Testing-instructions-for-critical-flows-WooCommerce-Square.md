@@ -749,6 +749,7 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 1. The transaction should be successfully processed.
 2. The WooCommerce order status should be updated to reflect the successful payment.
 3. If the user closes or ignores the popup without completing the Cash App transaction, the WooCommerce payment process should not proceed.
+4. Device type "Desktop" should be mentioned in the order attribution section
 
 <details>
   <summary>Screenshot </summary>
@@ -779,7 +780,7 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 1. The transaction should be successfully processed.
 2. The WooCommerce order status should be updated to reflect the successful payment.
 3. If the user closes or ignores the popup without completing the Cash App transaction, the WooCommerce payment process should not proceed.
-4. Device type should be mentioned in the order attribution section
+4. Device type "Mobile" should be mentioned in the order attribution section
 
 <details>
   <summary>Screenshot </summary>
