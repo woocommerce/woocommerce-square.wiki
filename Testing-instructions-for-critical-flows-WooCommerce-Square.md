@@ -669,4 +669,36 @@ Verify checkout using WooCommerce Blocks
 
 </details>
 
+--
+
+### Cash App Pay Setting > Cash App Pay Button Theme
+
+**Test Steps:**
+
+1. Goto WP Dashboard
+2. Goto WooCommerce > Payments > Cash App Pay (Square)
+3. Select Dark or Light
+4. Save Changes
+
+**Expected Result:**
+
+The selected theme (Dark or Light) should be applied to the Cash App Pay button on the checkout page.
+
+
+
+<details>
+  <summary>Dark Theme Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/0cff136f-16e8-4b7a-baed-558ba3e63698)
+
+</details>
+
+<details>
+  <summary>Light Theme Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/a7dd95f5-33cc-4cc8-910e-f294e2c6626e)
+
+</details>
+
+---
 
