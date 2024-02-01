@@ -658,6 +658,8 @@ Verify checkout using WooCommerce Blocks
 
 <img width="947" alt="image" src="https://github.com/woocommerce/woocommerce-square/assets/67687255/59427b80-7f12-4ad5-adb1-8b25dfb1b5a8">
 
+<img width="1439" alt="image" src="https://github.com/woocommerce/woocommerce-square/assets/67687255/3eeb5ca1-44eb-44ca-ba0d-19ed98a5405c">
+
 </details>
 
 
