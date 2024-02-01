@@ -735,7 +735,7 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 
 **Test Steps:**
 
-1. Add to the cart any product (except Pre-order, Subscription products)
+1. Add to the cart any product (except Pre-order and subscription products)
 2. Goto Cart and Process for Checkout
 3. Select Cash app for payment
 4. Click on the Cash App payment button to proceed.
@@ -749,3 +749,21 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 1. The transaction should be successfully processed.
 2. The WooCommerce order status should be updated to reflect the successful payment.
 3. If the user closes or ignores the popup without completing the Cash App transaction, the WooCommerce payment process should not proceed.
+
+---
+
+### Cash App Payment Method Availability Based on Address
+
+**Test Steps:**
+
+1. Add to the cart any product (except Pre-order and subscription products)
+2. Goto Cart and Process for Checkout
+3. Enter shipping and billing addresses located in the USA
+4. Enter shipping and billing addresses located outside the USA.
+5. Review the available payment methods.
+
+**Expected Result:**
+
+If the Cash App is configured to be available only for customers in the USA, it should not appear as a payment method when the shipping or billing address is set to a location outside the USA.
+
+---
