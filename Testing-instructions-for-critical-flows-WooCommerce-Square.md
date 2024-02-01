@@ -723,7 +723,7 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 </details>
 
 <details>
-  <summary>SemiRound button shape - Screenshot</summary>
+  <summary>Screenshot - SemiRound button shape </summary>
 
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/d638a229-c06d-4f34-b01e-3e30c3945bb9)
 
