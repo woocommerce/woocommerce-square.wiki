@@ -650,7 +650,8 @@ Verify checkout using WooCommerce Blocks
 
 **Expected Result:**
 
-1. 
+1. Title and Description should appear on the checkout page
+2. Title Should appear in WooCommerce > Payments > Cash App Pay (Square)
 
 <details>
   <summary>Screenshot</summary>
