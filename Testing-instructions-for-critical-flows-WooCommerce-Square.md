@@ -828,3 +828,5 @@ The refund process for orders paid through the Cash app pay (square) payment gat
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/e99c87fc-1b97-4a54-a36f-58bc33fba993)
 
 </details>
+
+---
