@@ -805,3 +805,26 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 If the Cash App is configured to be available only for customers in the USA, it should not appear as a payment method when the shipping or billing address is set to a location outside the USA.
 
 ---
+
+### Cash app - Refund
+
+
+**Test Steps**
+1. Open an order made through Square from WooCommerce > Orders
+2. Click on the Refund button
+3. Enter the refund amount and a reason(optional)
+4. Click on Refund via Cash app pay (square)
+5. Observe the order note message
+6. Cross verify the refund amount and message in the Square Dashboard under Transactions.
+
+**Expected Result**
+The refund process for orders paid through the Cash app pay (square) payment gateway can be initiated successfully.
+
+<details>
+  <summary>Screenshot </summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/aab3991c-c007-43b9-99d3-f399eb82cff2)
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/e99c87fc-1b97-4a54-a36f-58bc33fba993)
+
+</details>
