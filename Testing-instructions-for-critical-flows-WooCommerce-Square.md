@@ -669,7 +669,7 @@ Verify checkout using WooCommerce Blocks
 
 </details>
 
---
+---
 
 ### Cash App Pay Setting > Cash App Pay Button Theme
 
