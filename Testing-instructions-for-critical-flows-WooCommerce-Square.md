@@ -637,6 +637,13 @@ Verify checkout using WooCommerce Blocks
 4. If enabled, the checkbox in the Cash app should work accordingly.
 5. If disabled, the checkbox Cash app should not appear in the checkout
 
+<details>
+  <summary>Screenshot</summary>
+
+<img width="1437" alt="image" src="https://github.com/woocommerce/woocommerce-square/assets/67687255/6118dae3-c530-4dbb-b7f2-b51b304eeb82">
+
+</details>
+
 ---
 
 ### Cash App Pay Setting > Title/Description
