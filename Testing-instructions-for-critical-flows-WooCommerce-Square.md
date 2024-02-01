@@ -687,14 +687,14 @@ The selected theme (Dark or Light) should be applied to the Cash App Pay button 
 
 
 <details>
-  <summary>Dark Theme Screenshot</summary>
+  <summary>Screenshot - Dark Theme</summary>
 
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/0cff136f-16e8-4b7a-baed-558ba3e63698)
 
 </details>
 
 <details>
-  <summary>Light Theme Screenshot</summary>
+  <summary>Screenshot - Light Theme</summary>
 
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/a7dd95f5-33cc-4cc8-910e-f294e2c6626e)
 
@@ -712,10 +712,11 @@ The selected theme (Dark or Light) should be applied to the Cash App Pay button 
 4. Save Changes
 
 **Expected Result:**
+
 The selected button shape (Semiround, Round) should be applied to the Cash App Pay button on the checkout page.
 
 <details>
-  <summary>Round button shape - Screenshot</summary>
+  <summary>Screenshot - Round button shape </summary>
 
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/5d8afceb-7bf1-4aaa-b120-0e9081330b49)
 
