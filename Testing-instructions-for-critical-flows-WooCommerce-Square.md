@@ -731,7 +731,7 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 
 ---
 
-### Payment with Cash App
+### Payment with Cash App - Desktop
 
 **Test Steps:**
 
@@ -750,8 +750,45 @@ The selected button shape (Semiround, Round) should be applied to the Cash App P
 2. The WooCommerce order status should be updated to reflect the successful payment.
 3. If the user closes or ignores the popup without completing the Cash App transaction, the WooCommerce payment process should not proceed.
 
+<details>
+  <summary>Screenshot </summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/96a07e05-4a18-4406-9693-24a90d3ed5c8)
+
+</details>
+
 ---
 
+### Payment with Cash App - Mobile
+
+**Test Steps:**
+
+1. Open Mobile Browser like ( Safari, Chrome)
+2. Enter Store Url 
+1. Add to the cart any product (except Pre-order and subscription products)
+2. Goto Cart and Process for Checkout
+3. Select Cash app for payment
+4. Click on the Cash App payment button to proceed.
+5. Redirect to the cash app mobile application
+6. Confirm and approve the transaction within the Cash App.
+7. Redirect back to the checkout page
+8. Click on the place order button
+
+**Expected Result:**
+
+1. The transaction should be successfully processed.
+2. The WooCommerce order status should be updated to reflect the successful payment.
+3. If the user closes or ignores the popup without completing the Cash App transaction, the WooCommerce payment process should not proceed.
+4. Device type should be mentioned in the order attribution section
+
+<details>
+  <summary>Screenshot </summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/584827d6-1087-414d-837d-887127a201a8)
+
+</details>
+
+---
 ### Cash App Payment Method Availability Based on Address
 
 **Test Steps:**
