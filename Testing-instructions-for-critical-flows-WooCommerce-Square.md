@@ -609,6 +609,7 @@ Verify checkout using WooCommerce Blocks
 2. Verify that the Square payment option is displayed as a payment method on the checkout page.
 3. Check the order confirmation page to ensure that the payment method is listed as Square
 4. Also allow users to pay using digital wallets like (Gpay, or Apple Pay)  
+5. Also compatible with Cash app pay 
 
 <details>
   <summary>Screenshot</summary>
