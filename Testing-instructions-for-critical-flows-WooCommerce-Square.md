@@ -878,4 +878,11 @@ Cash app > Transaction Type > Charge Virtual-Only Orders
 
 Verify that the order payment is already charged, and the order status is updated accordingly.
 
+<details>
+  <summary>Screenshot </summary>
+
+https://github.com/woocommerce/woocommerce-square/assets/67687255/a8233450-56ef-4723-b146-828614496169
+
+</details>
+
 ---
