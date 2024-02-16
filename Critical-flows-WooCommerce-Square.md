@@ -34,3 +34,9 @@
 | Merchant  | Payment with Cash App - Mobile  | Verify Payment with Cash App - Mobile	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#payment-with-cash-app---mobile)  |    ✅    |
 | Shopper  | Country Specific  | Verify Cash App Payment Method Availability Based on Address	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app-payment-method-availability-based-on-address)  |    ✅    |
 | Merchant  | refund  | Verify Cash App Payment Refund	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app---refund)  |    ✅    |
+| Merchant  | Authorization  | Verify Cash app > Transaction Type > Authorization	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--authorization)  |       |
+| Merchant  | Transaction type > Authorization    | Verify Cash app > Transaction Type > Charge Virtual-Only Orders	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--charge-virtual-only-orders)  |       |
+| Merchant  | Transaction type > Authorization   | Verify Cash app > Transaction Type > Capture Paid Orders	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--capture-paid-orders)  |        |
+| Merchant  | Transaction type > Charge   | Cash app > Transaction Type > Charge  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--charge)  |       |
+
+
