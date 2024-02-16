@@ -834,7 +834,7 @@ The refund process for orders paid through the Cash app pay (square) payment gat
 
 ---
 
-Cash app > Transaction Type > Authorization
+### Cash app > Transaction Type > Authorization
 
 Verify the functionality of the "Authorization" transaction type.
 
@@ -864,7 +864,11 @@ https://github.com/woocommerce/woocommerce-square/assets/67687255/1c5d1d5e-eeb5-
 
 ---
 
-Cash app > Transaction Type > Charge Virtual-Only Orders
+### Cash app > Transaction Type > Charge Virtual-Only Orders
+
+Verify the functionality of the "Authorization" transaction type with options to charge virtual-only orders.
+
+
 
 **Test Steps**
 
@@ -884,5 +888,47 @@ Verify that the order payment is already charged, and the order status is update
 https://github.com/woocommerce/woocommerce-square/assets/67687255/a8233450-56ef-4723-b146-828614496169
 
 </details>
+
+---
+
+### Cash app > Transaction Type > Capture Paid Orders
+
+Verify the functionality of the "Authorization" transaction type with options to charge Capture Paid orders.
+
+**Test Steps**
+
+1. Navigate the WooCommerce setting > Payment > Cash App Pay (Square)
+2. Select transaction type > Authorization
+3. Select Charge Capture Paid Orders
+3. Save the changes
+4. Place an order with Cash App Pay.
+5. Goto Edit order, and verify update the order status to "processing" or "Completed"
+
+**Expected Result**
+
+Verify that the charge for the order is captured automatically when they are changed status changed to Processing or Completed.
+
+<details>
+  <summary>Screenshot </summary>
+
+https://github.com/woocommerce/woocommerce-square/assets/67687255/79677b39-e3fa-446c-a1de-abca0415b541
+
+</details>
+
+---
+
+### Cash app > Transaction Type > Charge
+
+**Test steps:**
+
+1. Navigate the WooCommerce setting > Payment > Cash App Pay (Square)
+2. Select transaction type > Charge
+3. Save the changes
+4. Place an order with Cash App Pay.
+
+**Expected Result:**
+
+1. Goto Edit order, and verify update the order status should be "processing" 
+2. Automatically capture orders.
 
 ---
