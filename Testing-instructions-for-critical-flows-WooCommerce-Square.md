@@ -833,3 +833,49 @@ The refund process for orders paid through the Cash app pay (square) payment gat
 </details>
 
 ---
+
+Cash app > Transaction Type > Authorization
+
+Verify the functionality of the "Authorization" transaction type.
+
+**Test Steps**
+
+1. Navigate the WooCommerce setting > Payment > Cash App Pay (Square)
+2. Select transaction type > Authorization
+3. Save the changes
+4. Place an order with Cash App Pay.
+5. Go to Edit order and verify that the order status is "On Hold," and the order notes contain the note Cash App Pay (Square) Test Authorization Approved for an amount of xx.xx.
+6. Click the "Capture Charge" button.
+ 
+**Expected Result**
+
+1. If the transaction Type setting is set to “Authorization”, you can manually capture these payments from the WooCommerce > Orders page.
+2. An authorized transaction can be captured for up to 6 days; after 6 days, you must ask the customer to re-authorize the transaction to capture payment.
+3. A captured amount cannot differ from the authorized amount.
+4. verify that it captures the payment, after capture payment updating the order status "Processing" accordingly.
+
+<details>
+  <summary>Screenshot </summary>
+
+https://github.com/woocommerce/woocommerce-square/assets/67687255/1c5d1d5e-eeb5-4865-b257-b6d2f0325794
+
+</details>
+
+
+---
+
+Cash app > Transaction Type > Charge Virtual-Only Orders
+
+**Test Steps**
+
+1. Navigate the WooCommerce setting > Payment > Cash App Pay (Square)
+2. Select transaction type > Authorization
+3. Select Charge Virtual-Only Orders
+3. Save the changes
+4. Add a virtual product to the cart and place an order with Cash App Pay.
+
+**Expected Result**
+
+Verify that the order payment is already charged, and the order status is updated accordingly.
+
+---
