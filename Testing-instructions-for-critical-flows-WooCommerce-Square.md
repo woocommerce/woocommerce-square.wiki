@@ -932,3 +932,24 @@ https://github.com/woocommerce/woocommerce-square/assets/67687255/79677b39-e3fa-
 2. Automatically capture orders.
 
 ---
+
+### Disable the gateway if the currency is not supported
+
+**Test steps:**
+
+1. Goto WordPress backend > Woocmmerce > Settings > General
+2. Change Currency and Set your store up using EUR
+3. Use a business location using another currency such as USD
+4. See the error appear in the WP admin
+
+**Expected Result:**
+1. The Square payment method should not be available for selection or should be disabled in the payment method settings due to the currency mismatch between the store currency and the business location currency.
+2. A clear error message should inform the user that Square payment is not supported 
+
+<details>
+  <summary>Screenshot </summary>
+
+https://github.com/woocommerce/woocommerce-square/assets/67687255/988a4512-1399-4529-9a98-d8696ecb2653
+
+
+</details>
