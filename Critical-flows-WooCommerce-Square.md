@@ -38,5 +38,5 @@
 | Merchant  | Transaction type > Authorization    | Verify Cash app > Transaction Type > Charge Virtual-Only Orders	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--charge-virtual-only-orders)  |       |
 | Merchant  | Transaction type > Authorization   | Verify Cash app > Transaction Type > Capture Paid Orders	  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--capture-paid-orders)  |        |
 | Merchant  | Transaction type > Charge   | Cash app > Transaction Type > Charge  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#cash-app--transaction-type--charge)  |       |
-
+| Merchant  | Different currency | Disable the gateway if the currency is not supported  | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#disable-the-gateway-if-the-currency-is-not-supported)  |       |
 
