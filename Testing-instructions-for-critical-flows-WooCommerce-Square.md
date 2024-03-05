@@ -953,3 +953,39 @@ https://github.com/woocommerce/woocommerce-square/assets/67687255/988a4512-1399-
 
 
 </details>
+
+
+---
+
+### Buying a gift card product type using Cash App Pay
+
+**Test steps:**
+
+1. Create a gift card product.
+1. Go to the product page on the front-end of the web store, choose "Buy a new gift card," enter details, and add the product to the cart.
+1. Go to the checkout and verify that Cash App Pay is available in the listed payment methods.
+1. Place an order using the Cash App Pay gateway and verify that the order is placed successfully.
+1. Verify that the gift card is created and activated.
+1. Verify that an email is sent to the recipient.
+1. Go to the gift card product page again, choose "Add value to an existing gift card," and add the product to the cart.
+1. Place an order using the Cash App Pay gateway and verify that the order is placed successfully.
+
+
+**Expected result:**
+
+1. Cash App Pay should be available as a payment option during checkout for purchasing both new gift cards and adding value to existing gift cards.
+1. The order should be successfully placed using Cash App Pay.
+1. The gift card should be created and activated for new purchases or topped up with additional value for existing cards.
+1. An email notification should be sent to the recipient for both new gift card purchases and top-up transactions.
+1. Upon completion of the orders, the gift card should reflect the purchased or added value in the user's account.
+1. The transactions should be recorded accurately in the system, reflecting the correct amounts and payment status.
+
+<details>
+  <summary>Screenshot </summary>
+
+
+https://github.com/woocommerce/woocommerce-square/assets/67687255/22f386f1-8233-4f58-90c4-7de218363662
+
+
+</details>
+
