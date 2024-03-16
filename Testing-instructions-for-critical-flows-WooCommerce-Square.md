@@ -566,6 +566,10 @@ Use test cards [provided by Square](https://developer.squareup.com/docs/devtools
 
 </details>
 
+Note:
+Square Gift card no for sandbox testing doc [here](https://developer.squareup.com/docs/devtools/sandbox/payments)
+7783 3200 0000 0000
+
 ---
 
 ### Email notification for the gift card recipient
@@ -980,6 +984,9 @@ https://github.com/woocommerce/woocommerce-square/assets/67687255/988a4512-1399-
 1. Upon completion of the orders, the gift card should reflect the purchased or added value in the user's account.
 1. The transactions should be recorded accurately in the system, reflecting the correct amounts and payment status.
 
+Note:
+
+
 <details>
   <summary>Screenshot </summary>
 
@@ -988,4 +995,10 @@ https://github.com/woocommerce/woocommerce-square/assets/67687255/22f386f1-8233-
 
 
 </details>
+
+Note:
+Square Gift card no for sandbox testing doc [here](https://developer.squareup.com/docs/devtools/sandbox/payments)
+7783 3200 0000 0000
+
+
 
