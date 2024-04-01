@@ -9,8 +9,8 @@ Download and Install the [Woocommerce extension](https://woo.com/download/)
 1. Install the plugin zip in the Plugin Uploader screen of the store
 
 **Expected Result**
-1. Product CSV Import Suite requires WooCommerce to be installed and active. You can download [WooCommerce](https://woocommerce.com/) here.
-2. Without WooCommerce, the CSV extension cannot be activated. It throws an error Like: "This plugin cannot be activated because required plugins are missing or inactive."
+1. Square requires WooCommerce to be installed and active. You can download [WooCommerce](https://woocommerce.com/) here.
+2. Without WooCommerce, the Square extension cannot be activated. It throws an error Like: "This plugin cannot be activated because required plugins are missing or inactive."
 
 ---
 
