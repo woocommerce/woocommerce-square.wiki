@@ -1,3 +1,7 @@
+### Theme Compatibility
+Twenty Twenty-Four
+
+---
 ### Can activate the plugin without any error
 The plugin should be installed and activated without any error or trouble.
 
