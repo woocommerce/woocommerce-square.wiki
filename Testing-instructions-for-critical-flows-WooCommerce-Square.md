@@ -64,13 +64,25 @@ Square setting tabs and square credit cards should appear as expected.
 ---
 
 ### Connect a Square account
+
 To verify the successful connection between WordPress and Square Live/Sandbox account for payment processing.
 
 **Test Steps**
-1. Enable the Sandbox Mode via the Square settings under WP Admin > WooCommerce > Settings > Payments > Square. 
-Enable sandbox mode and then head to the section > Sandbox settings below where you’ll create an app in your Square account.
 
-2. Valid Square Live/Sandbox account credentials ""Sandbox Application ID"" and ""Sandbox Access Token"" Copy from square account and Paste it to wordpress Sandbox settings and save .
+1. After installing there is one button "Connect with Square"
+2. Redirect to the square site
+3. Enter your credential 
+4. Confirm your site and click on "redirect me"
+5. Select business location
+6. Enable payment methods like (Credit & Debit Cards, Digital Wallets, Cash App Pay (US-only), Gift card)
+7. Click on "Next" button
+8. Navigate and Click on "Go to sandbox Settings"
+9. Configure Sandbox Settings > Enable Sandbox Mode toggle button 
+10. Enter "Access ID and Application token"
+11. Apply changes  
+12. Goto Woocommerce > Settings > Navigate to Connection 
+13. Click on "Connect to Square"
+
 
 **Expected Result**
 
@@ -83,6 +95,12 @@ Enable sandbox mode and then head to the section > Sandbox settings below where 
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/0b790356-b70c-4a2c-8420-f52bb9d7fffe)
 
 </details>
+
+---
+### Enable/Disable Payment Gateway in WooCommerce Settings while Onboarding
+
+**Test steps:**
+1. 
 
 ---
 
