@@ -80,7 +80,7 @@ Enable sandbox mode and then head to the section > Sandbox settings below where 
 <details>
   <summary>Screenshot</summary>
 
-![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/bba6296c-1ae1-4fe8-8500-54bbeee2ca20)
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/0b790356-b70c-4a2c-8420-f52bb9d7fffe)
 
 </details>
 
