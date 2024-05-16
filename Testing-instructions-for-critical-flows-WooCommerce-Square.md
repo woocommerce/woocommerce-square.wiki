@@ -15,6 +15,14 @@ Download and Install the [Woocommerce extension](https://woo.com/download/)
 **Expected Result**
 1. Square requires WooCommerce to be installed and active. You can download [WooCommerce](https://woocommerce.com/) here.
 2. Without WooCommerce, the Square extension cannot be activated. It throws an error Like: "This plugin cannot be activated because required plugins are missing or inactive."
+3. The thank you screen will appear 
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/5c13fcb1-ea2d-4975-adb9-b4b24e37fe94)
+
+</details>
 
 ---
 
