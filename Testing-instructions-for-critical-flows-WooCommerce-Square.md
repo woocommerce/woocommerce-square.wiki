@@ -16,11 +16,12 @@ Download and Install the [Woocommerce extension](https://woo.com/download/)
 1. Square requires WooCommerce to be installed and active. You can download [WooCommerce](https://woocommerce.com/) here.
 2. Without WooCommerce, the Square extension cannot be activated. It throws an error Like: "This plugin cannot be activated because required plugins are missing or inactive."
 3. The thank you screen will appear 
+4. The Square onboarding menu appears under Woocommerce > Square onboarding
 
 <details>
   <summary>Screenshot</summary>
 
-![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/5c13fcb1-ea2d-4975-adb9-b4b24e37fe94)
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/7cfc5bf1-6435-4291-8ad5-dcdb3c95c90a)
 
 </details>
 
@@ -55,8 +56,8 @@ Square setting tabs and square credit cards should appear as expected.
 <details>
   <summary>Screenshot</summary>
 
-![image](https://github.com/qasumitbagthariya/Test/assets/67687255/92808e99-73e0-4f0b-b375-9f73985ac6ce)
-![image](https://github.com/qasumitbagthariya/Test/assets/67687255/858a8a3c-5812-454f-980d-0454ce5e3258)
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/a396adcb-3c73-4ce6-82e8-5980cdb7094a)
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/1c9c1f93-0f90-47ff-a689-901cbab8cdc9)
 
 </details>
 
