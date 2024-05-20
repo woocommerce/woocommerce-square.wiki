@@ -448,8 +448,26 @@ Inventory tracking when SOR is Square
 
 </details>
 
-
 ---
+
+### Sync Stock management unchecked 
+
+1. Goto Woocommerce > Settings > Square
+2. Navigate to Configure Sync Settings and set "Square" or "WooCommerce" as the SOR.
+3. Create a new product
+4. Navigate Product data > General
+5. Enable Sync with Square
+6. Goto Product data > Inventory tab
+7. Make sure Stock management is unchecked
+8. Publish product
+
+**Expected result:**
+
+1. The "Synced with Square (sync inventory)" link should be there in Stock management
+2. "Synced with Square" redirects to square setting tab
+ 
+---
+
 ### Refund
 verify the successful refund process for orders paid through the Square
 
