@@ -221,7 +221,7 @@ Take payments on your store with Apple Pay and Google Pay.
 **Test Steps**
 1. Navigate the WooCommerce setting > Payment 
 2. Select Square 
-3. Navigate the Digital wallet setting
+3. Navigate the Manage Digital wallet setting
 4. Enable digital wallet setting
 
 **Expected Result**
