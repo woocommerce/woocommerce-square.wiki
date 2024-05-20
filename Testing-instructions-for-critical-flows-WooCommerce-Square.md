@@ -465,7 +465,15 @@ Inventory tracking when SOR is Square
 
 1. The "Synced with Square (sync inventory)" link should be there in Stock management
 2. "Synced with Square" redirects to square setting tab
- 
+3. "(sync inventory)" to check quickly sync inventory and enable manage stock with updated stock
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/53983847-80dc-48f5-93ba-12186e7a6168)
+
+</details>
+
 ---
 
 ### Refund
