@@ -399,6 +399,57 @@ Inventory tracking when SOR is Square
 </details>
 
 ---
+
+### Sync Inventory stock from Square - (SOR Square)
+
+**Test steps:**
+
+1. Goto Woocommerce > Settings > Square
+2. Navigate to Configure Sync Settings and set "Square" as the SOR.
+3. Enable Sync Inventory "Enable to fetch inventory changes from Square" setting
+3. Goto Products > Edit any product that is Sync with Square
+4. Go to the "Inventory" tab of product data and click the "Sync stock from Square" link.
+
+**Expected result:**
+
+1. The product's stock quantity in WooCommerce should be updated to match the stock quantity in Square.
+1. The updated stock quantity should be reflected on the product's Inventory tab in the WooCommerce admin.
+1. The Shop page on the front-end should show the correct updated stock quantity.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/1c73a9e4-8992-4ee4-8ff5-b830ba611231)
+
+</details>
+
+---
+
+### Sync Inventory stock from Square - (SOR WooCommerce)
+
+**Test steps:**
+
+1. Goto Woocommerce > Settings > Square
+2. Navigate to Configure Sync Settings and set "WooCommerce" as the SOR.
+3. Enable Sync Inventory "Enable to push inventory changes to Square" setting
+3. Goto Products > Edit any product that is Sync with Square
+4. Go to the "Inventory" tab of product data and click the "Fetch Stock from square" link.
+
+**Expected result:**
+
+1. The product's stock quantity in WooCommerce should be updated to match the stock quantity 
+1. The updated stock quantity should be reflected on the product's Inventory tab in the WooCommerce admin.
+1. The Shop page on the front-end should show the correct updated stock quantity.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/fcff528f-dc58-471f-8fbf-32d39c5cbf2f)
+
+</details>
+
+
+---
 ### Refund
 verify the successful refund process for orders paid through the Square
 
