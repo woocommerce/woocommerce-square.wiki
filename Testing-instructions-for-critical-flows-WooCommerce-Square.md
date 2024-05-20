@@ -116,6 +116,7 @@ To verify the successful connection between WordPress and Square Live/Sandbox ac
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/ebe754f7-09e7-4d57-8835-479868f48206)
 
 </details>
+
 ---
 
 ### Enable/Disable Payment Gateway in WooCommerce Settings
