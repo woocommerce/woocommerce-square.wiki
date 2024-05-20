@@ -109,10 +109,13 @@ To verify the successful connection between WordPress and Square Live/Sandbox ac
 2. The enabled payment gateway should also be listed in the WooCommerce>Settings>Payment tab of the WooCommerce settings. 
 3. During the checkout process, the enabled payment gateway should be available for customers to select and use for payment.
 
+<details>
+  <summary>Screenshot</summary>
+
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/222b4cc9-4e90-4c4e-bc40-6467502a1f9b)
 ![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/ebe754f7-09e7-4d57-8835-479868f48206)
 
-
+</details>
 ---
 
 ### Enable/Disable Payment Gateway in WooCommerce Settings
