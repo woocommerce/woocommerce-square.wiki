@@ -100,7 +100,18 @@ To verify the successful connection between WordPress and Square Live/Sandbox ac
 ### Enable/Disable Payment Gateway in WooCommerce Settings while Onboarding
 
 **Test steps:**
-1. 
+1. Connect to site to square ([step-1](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#connect-a-square-account---onboarding))
+2. Enable/Disable toggle payment method like ( credit card, Digital wallet, Cash app, Giftcard)
+3. Click on the "Next" button
+
+**Expected result:**
+1. The enabled payment gateway should appear on the next screen under the "Manage Payments" section.
+2. The enabled payment gateway should also be listed in the WooCommerce>Settings>Payment tab of the WooCommerce settings. 
+3. During the checkout process, the enabled payment gateway should be available for customers to select and use for payment.
+
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/222b4cc9-4e90-4c4e-bc40-6467502a1f9b)
+![image](https://github.com/woocommerce/woocommerce-square/assets/67687255/ebe754f7-09e7-4d57-8835-479868f48206)
+
 
 ---
 
