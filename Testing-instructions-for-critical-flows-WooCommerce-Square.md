@@ -199,7 +199,7 @@ Verify the function "Accepted card logos"
 
 ---
 
-### Payment Gateway - Accepted Card Logos - Customer Profiles
+### Payment Gateway - Customer Profiles
 
 Verify Customers can save their payment methods for future use at checkout. This is required for Subscriptions and Pre-Orders products.
 
