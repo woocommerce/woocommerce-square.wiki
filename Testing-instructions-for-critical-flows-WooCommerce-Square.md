@@ -63,7 +63,7 @@ Square setting tabs and square credit cards should appear as expected.
 
 ---
 
-### Connect a Square account
+### Connect a Square account - Onboarding
 
 To verify the successful connection between WordPress and Square Live/Sandbox account for payment processing.
 
