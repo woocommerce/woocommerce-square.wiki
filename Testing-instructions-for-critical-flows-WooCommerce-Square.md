@@ -465,7 +465,8 @@ Inventory tracking when SOR is Square
 
 1. The "Synced with Square (sync inventory)" link should be there in Stock management
 2. "Synced with Square" redirects to square setting tab
-3. "(sync inventory)" to check quickly sync inventory and enable manage stock with updated stock
+3. "(sync inventory)" to check quickly sync inventory and enable manage stock with updated stock. Once you click, Only if we have square side tracking stock enabled will this enable stock management. Otherwise, clicking will result in nothing happening.
+
 
 <details>
   <summary>Screenshot</summary>
