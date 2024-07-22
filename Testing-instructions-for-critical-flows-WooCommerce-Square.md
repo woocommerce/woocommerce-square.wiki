@@ -1132,4 +1132,79 @@ Square Gift card no for sandbox testing doc [here](https://developer.squareup.co
 7783 3200 0000 0000
 
 
+---
+### Subscription compatibility with Square
 
+**Pre-requisites:**
+Install Subscription [Extension](https://github.com/woocommerce/woocommerce-subscriptions/releases)
+
+**Subscription product purchase with new square CC**
+
+**Test steps:**
+
+1. Create a simple subscription product
+2. Add to cart and checkout
+3. Process payment with new square credit card
+
+**Expected Result:**
+
+1. The payment should be processed successfully using the new Square credit card.
+2. The new subscription should be display under subscription
+
+---
+
+**Subscription product purchase with save square CC**
+
+
+**Subscription product purchase with new square CC**
+
+**Test steps:**
+
+1. Create a simple subscription product
+2. Add to cart and checkout
+3. Process payment with a Save square credit card
+
+**Expected Result:**
+
+1. The payment should be processed successfully using the new Square credit card.
+2. The new subscription should be displayed under the subscription
+
+---
+
+**Subscription manual renewal with square CC**
+
+**Test steps:**
+
+1. Create a simple subscription product
+2. Add to cart and checkout
+3. Process payment with a Save or New square credit card
+4. got to particular subscription and renew with square credit card
+
+Expected Result:
+
+1. Manual renewal is processed successfully using the Square credit card.
+
+---
+
+**Change the subscription payment method**
+
+**Test steps:**
+
+1. Goto my account > Subscription 
+2. Select any subscription 
+3. Navigate to Actions > Change the subscription payment method
+3. Select any other square credit card and click on change payment method button
+
+**Expected Result:**
+
+1. The user can select a different Square credit card from the list or add a new one.
+1. The payment method for the subscription is updated successfully and used for future renewal subscriptions.
+
+<details>
+  <summary>Screenshot </summary>
+
+<img width="1008" alt="image" src="https://github.com/user-attachments/assets/562cdcbe-77c4-4753-bb0d-c9c4d2404571">
+
+</details>
+
+---
