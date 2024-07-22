@@ -1138,7 +1138,7 @@ Square Gift card no for sandbox testing doc [here](https://developer.squareup.co
 **Pre-requisites:**
 Install Subscription [Extension](https://github.com/woocommerce/woocommerce-subscriptions/releases)
 
-**Subscription product purchase with new square CC**
+### Subscription product purchase with new square CC
 
 **Test steps:**
 
@@ -1153,7 +1153,7 @@ Install Subscription [Extension](https://github.com/woocommerce/woocommerce-subs
 
 ---
 
-**Subscription product purchase with save square CC**
+### Subscription product purchase with save square CC
 
 **Test steps:**
 
@@ -1168,7 +1168,7 @@ Install Subscription [Extension](https://github.com/woocommerce/woocommerce-subs
 
 ---
 
-**Subscription manual renewal with square CC**
+### Subscription manual renewal with square CC
 
 **Test steps:**
 
@@ -1183,7 +1183,7 @@ Expected Result:
 
 ---
 
-**Change the subscription payment method**
+### Change the subscription payment method
 
 **Test steps:**
 
@@ -1214,7 +1214,7 @@ Expected Result:
 
 ---
 
-**Create a Upfront product and payment with square cc**
+### Create a Upfront product and payment with square cc
 
 **Test Sptes:**
 
@@ -1226,7 +1226,7 @@ Expected Result:
 
 ---
 
-**Payment with cashapp on upfront products**
+### Payment with cashapp on upfront products
 
 **Test Sptes:**
 
@@ -1239,7 +1239,7 @@ Expected Result:
 
 ---
 
-**Create a upon release product and payment with square cc**
+### Create a upon release product and payment with square cc
 
 **Test Sptes:**
 
