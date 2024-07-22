@@ -1155,9 +1155,6 @@ Install Subscription [Extension](https://github.com/woocommerce/woocommerce-subs
 
 **Subscription product purchase with save square CC**
 
-
-**Subscription product purchase with new square CC**
-
 **Test steps:**
 
 1. Create a simple subscription product
@@ -1208,3 +1205,50 @@ Expected Result:
 </details>
 
 ---
+
+### Pre-order compatibility with Square
+
+**Pre-requisites:**
+
+1. Download and install Pre-order [extension](https://github.com/woocommerce/woocommerce-pre-orders/releases)
+
+---
+
+**Create a Upfront product and payment with square cc**
+
+**Test Sptes:**
+
+1. Create a pre-order "upfront" product
+2. Add to cart and checkout with Square credit card
+
+Expected Result:
+1. The payment is processed successfully using the Square credit card.
+
+---
+
+**Payment with cashapp on upfront products**
+
+**Test Sptes:**
+
+1. Create a pre-order "upfront" product
+2. Add to cart and checkout with Cashapp 
+
+**Expected Result:**
+
+1. The payment is processed successfully using the Square credit card.
+
+---
+
+**Create a upon release product and payment with square cc**
+
+**Test Sptes:**
+
+1. Create a pre-order "upon release" product
+2. Add to cart and checkout with Square credit card
+
+**Expected Result:**
+
+1. The payment is processed successfully using the Square credit card.
+
+Note:
+The simple product should be removed and a warning should show up that the product was removed and the Pre-Order product was added
