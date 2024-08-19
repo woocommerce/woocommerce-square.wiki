@@ -1252,3 +1252,112 @@ Expected Result:
 
 Note:
 The simple product should be removed and a warning should show up that the product was removed and the Pre-Order product was added
+
+---
+
+### Guest user Creation and Payment Processing via Square Credit card During Checkout
+
+**Preconditions:**
+
+1. A subscription extension is installed and the subscription product is created in WooCommerce.
+2. Test below both scenario with Shortcode and block base checkout
+ 
+**Scenario 1: Guest user creation During Checkout for simple Products**
+
+**Test Steps:**
+
+1. Go to WooCommerce > Settings > Accounts & Privacy.
+1. Disable Guest Checkout.
+1. Account creation > Enable Allow customers to create an account during checkout.
+1. Open an incognito browser window.
+1. Visit the WooCommerce store and add a simple product to the cart.
+1. Proceed to checkout and use an email address that is not associated with any existing user account on the site.
+1. Choose Square credit card as the payment method.
+1. Complete the checkout process.
+
+**Expected Result:**
+
+1. Ensure that the order is placed successfully.
+1. Confirm that a new user account is created with the provided email.
+
+
+**Scenario 2: Guest user creation During Checkout for Subscription Products**
+
+**Test Steps:**
+
+1. Go to WooCommerce > Settings > Accounts & Privacy.
+1. Disable Guest Checkout.
+1. Account creation > Enable Allow customers to create an account during checkout.
+1. Ensure a subscription product is available in your WooCommerce store.
+1. Open an incognito browser window.
+1. Visit the WooCommerce store and add the subscription product to the cart.
+1. Proceed to checkout and use an email address that is not associated with any existing user account on the site.
+1. Choose Square credit card as the payment method.
+1. Complete the checkout process.
+
+**Expected Result:**
+
+1. Ensure that the subscription is created successfully.
+1. Confirm that a new user account is created with the provided email.
+
+<details>
+  <summary>Screenshot </summary>
+
+<img width="1213" alt="image" src="https://github.com/user-attachments/assets/2cdbff40-8865-4e2e-83e3-31b0db8ed3fe">
+
+</details>
+---
+
+### Guest user Creation and Payment Processing via Cash app Pay During Checkout
+
+**Preconditions:**
+
+1. A subscription extension is installed and the subscription product is created in WooCommerce.
+2. Test below both scenario with Shortcode and block base checkout
+ 
+**Scenario 1: Guest user creation During Checkout for simple Products**
+
+**Test Steps:**
+
+1. Go to WooCommerce > Settings > Accounts & Privacy.
+1. Disable Guest Checkout.
+1. Account creation > Enable Allow customers to create an account during checkout.
+1. Open an incognito browser window.
+1. Visit the WooCommerce store and add a simple product to the cart.
+1. Proceed to checkout and use an email address that is not associated with any existing user account on the site.
+1. Choose Cash app Pay as the payment method.
+1. Complete the checkout process.
+
+**Expected Result:**
+
+1. Ensure that the order is placed successfully.
+1. Confirm that a new user account is created with the provided email.
+
+
+**Scenario 2: Guest user creation During Checkout for Subscription Products**
+
+**Test Steps:**
+
+1. Go to WooCommerce > Settings > Accounts & Privacy.
+1. Disable Guest Checkout.
+1. Account creation > Enable Allow customers to create an account during checkout.
+1. Ensure a subscription product is available in your WooCommerce store.
+1. Open an incognito browser window.
+1. Visit the WooCommerce store and add the subscription product to the cart.
+1. Proceed to checkout and use an email address that is not associated with any existing user account on the site.
+1. Choose Cash app Pay as the payment method.
+1. Complete the checkout process.
+
+**Expected Result:**
+
+1. Ensure that the subscription is created successfully.
+1. Confirm that a new user account is created with the provided email.
+
+<details>
+  <summary>Screenshot </summary>
+
+<img width="1213" alt="image" src="https://github.com/user-attachments/assets/2cdbff40-8865-4e2e-83e3-31b0db8ed3fe">
+
+</details>
+
+---
