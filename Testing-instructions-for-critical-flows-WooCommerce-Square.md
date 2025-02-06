@@ -1361,3 +1361,106 @@ The simple product should be removed and a warning should show up that the produ
 </details>
 
 ---
+
+**Multiple Variations Support**
+
+**1. Woo SOR**
+
+**Test Steps:**
+
+1. Set WooCommerce as Source of Record (SOR).
+
+2. Create a Variable Product in WooCommerce with different attribute combinations:
+* 1 Custom Attribute
+* 1 Taxonomy Attribute
+* 2 Taxonomy Attributes
+* 2 Custom Attributes
+* 1 Custom + 1 Taxonomy Attribute
+* 2 Taxonomy Attributes + 1 Custom Attribute
+
+**3. Verify Auto-Sync to Square:**
+* Ensure all products are automatically synced to Square without issues.
+* Confirm that attributes, variations, and pricing are correctly reflected in Square.
+
+**4. Verify Manual Sync:**
+* Perform a manual sync using the "Sync" button in the plugin settings.
+* Verify that all products are correctly created and updated in Square.
+
+**5. Import Products from Square to WooCommerce:**
+Import all products from Square to WooCommerce.
+Confirm that attributes and variations remain intact (e.g., taxonomy attributes should not convert to custom attributes).
+
+**6. Make Changes to Random Products and Verify Sync:**
+* Add one more custom attribute to the "2 Taxonomy Attributes" product.
+* Remove one taxonomy attribute from the "2 Taxonomy Attributes + 1 Custom Attribute" product.
+* Add one more variation to any product.
+* Remove one variation from any product.
+* Change the dropdown of any variation in "1 Custom Attribute" product.
+* Change the dropdown of all variations in "2 Taxonomy Attributes + 1 Custom Attribute" product.
+* Add one more attribute value and update the dropdown values of each variation.
+
+**Expected Results:**
+
+* All product types should sync correctly between WooCommerce and Square.
+* Products auto-sync without data loss or corruption.
+* Manual sync functions correctly, reflecting updates in both systems.
+* Imported products from Square retain their attributes and variations without modification.
+* Modifications made in WooCommerce sync to Square correctly.
+* Modifications made in Square sync back to WooCommerce accurately.
+* No existing users are affected during testing.
+* Regression testing confirms stability by creating all product types in the trunk and syncing them in the fix branch.
+
+
+https://github.com/user-attachments/assets/9fa81014-002e-4ec6-942e-b34feaf24ee0
+
+
+
+**2. Square SOR**
+
+1. Set Square as Source of Record (SOR).
+
+2. Create a Variable Product in square dashboard with different attribute combinations:
+* 1 Custom Attribute
+* 1 Taxonomy Attribute
+* 2 Taxonomy Attributes
+* 2 Custom Attributes
+* 1 Custom + 1 Taxonomy Attribute
+* 2 Taxonomy Attributes + 1 Custom Attribute
+
+**3. Verify Auto-Sync to Square:**
+* Ensure all products are automatically synced to Square without issues.
+* Confirm that attributes, variations, and pricing are correctly reflected in Square.
+
+**4. Verify Manual Sync:**
+* Perform a manual sync using the "Sync" button in the plugin settings.
+* Verify that all products are correctly created and updated in Square.
+
+**5. Import Products from Square to WooCommerce:**
+Import all products from Square to WooCommerce.
+Confirm that attributes and variations remain intact (e.g., taxonomy attributes should not convert to custom attributes).
+
+**6. Make Changes to Random Products and Verify Sync:**
+* Add one more custom attribute to the "2 Taxonomy Attributes" product.
+* Remove one taxonomy attribute from the "2 Taxonomy Attributes + 1 Custom Attribute" product.
+* Add one more variation to any product.
+* Remove one variation from any product.
+* Change the dropdown of any variation in "1 Custom Attribute" product.
+* Change the dropdown of all variations in "2 Taxonomy Attributes + 1 Custom Attribute" product.
+* Add one more attribute value and update the dropdown values of each variation.
+
+**Expected Results:**
+
+* All product types should sync correctly between WooCommerce and Square.
+* Products auto-sync without data loss or corruption.
+* Manual sync functions correctly, reflecting updates in both systems.
+* Imported products from Square retain their attributes and variations without modification.
+* Modifications made in WooCommerce sync to Square correctly.
+* Modifications made in Square sync back to WooCommerce accurately.
+* No existing users are affected during testing.
+* Regression testing confirms stability by creating all product types in the trunk and syncing them in the fix branch.
+
+
+https://github.com/user-attachments/assets/743e0618-36de-40b5-9792-5727bf9b0655
+
+---
+
