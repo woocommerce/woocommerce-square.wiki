@@ -1362,7 +1362,7 @@ The simple product should be removed and a warning should show up that the produ
 
 ---
 
-**Multiple Variations Support**
+### Multiple Variations Support
 
 **1. Woo SOR**
 
