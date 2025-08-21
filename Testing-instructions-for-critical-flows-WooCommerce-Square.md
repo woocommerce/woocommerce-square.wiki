@@ -1464,3 +1464,18 @@ https://github.com/user-attachments/assets/743e0618-36de-40b5-9792-5727bf9b0655
 
 ---
 
+### Attribute Values Length & Count Validation with Square Sync
+
+**Test Steps:**
+
+1. Create a product in WooCommerce with one attribute containing 6 values, each value having 50+ characters (e.g., “Very long attribute value name that exceeds typical length for testing purposes”).
+2. Confirm that no error is displayed
+3. Save the product and verify sync with Square is successful (since only 6 values are present, which is below the 250 limit).
+4. Now, create another product with the same attribute but add 251+ values (you can quickly generate by pasting "Red | " multiple times).
+5. Save and check validation – confirm that the error message is displayed correctly.
+
+**Expected Results:**
+
+1. For 6 values (even if each >50 characters): No error, product syncs successfully.
+2. For 251+ values: Validation error is displayed as expected.
+
