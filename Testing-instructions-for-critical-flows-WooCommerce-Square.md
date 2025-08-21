@@ -1479,3 +1479,7 @@ https://github.com/user-attachments/assets/743e0618-36de-40b5-9792-5727bf9b0655
 1. For 6 values (even if each >50 characters): No error, product syncs successfully.
 2. For 251+ values: Validation error is displayed as expected.
 
+ref - Issue link
+https://linear.app/a8c/issue/SQUARE-147/attribute-limitation-is-250-values-but-plugin-js-checks-string-not
+
+---
