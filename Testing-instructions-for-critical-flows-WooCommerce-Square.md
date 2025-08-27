@@ -1483,3 +1483,38 @@ ref - Issue link
 https://linear.app/a8c/issue/SQUARE-147/attribute-limitation-is-250-values-but-plugin-js-checks-string-not
 
 ---
+
+### Opt-in setting for bidirectional order sync
+
+**Test Steps**
+
+1. Go to WP Admin → WooCommerce → Settings → Square → enable the Order Fulfillment Sync setting.
+1. Place an order in WooCommerce.
+1. Fulfill the order in the Square Dashboard.
+1. Wait 15 minutes, or manually run the wc_square_sync_orders event from Action Scheduler.
+1. Goto that particular order edit order → Order notes should include a direct link to the Square Order ID, with shipping details
+1. WooCommerce order status should update to “Completed”.
+1. Disable the Order Fulfillment Sync setting.
+1. Place another order in WooCommerce.
+1. Check Action Scheduler for pending actions.
+1. Edit the WooCommerce order, Order notes should include a direct link to the Square Order ID.
+1. Order should sync to Square but no fulfillment option should be available. Square order status should be “In Progress”.
+
+**Expected Result:**
+
+1. The setting is enabled successfully.
+1. The WooCommerce order syncs to Square and is available for fulfillment.
+1. The order status in Square updates to “Fulfilled.”
+1. The WooCommerce order status updates to “Completed.”
+1. The setting is disabled successfully.
+1. The order syncs to Square, but no fulfillment option is available.
+1. Order notes include a direct link to the Square Order ID.
+
+<details>
+  <summary> Video </summary>
+
+https://github.com/user-attachments/assets/e693e3d8-1055-4b6f-954d-2fec82698898
+
+https://github.com/user-attachments/assets/be403c32-b718-4ed7-965c-d5fa20a2990b
+
+</details>
