@@ -1518,3 +1518,41 @@ https://github.com/user-attachments/assets/e693e3d8-1055-4b6f-954d-2fec82698898
 https://github.com/user-attachments/assets/be403c32-b718-4ed7-965c-d5fa20a2990b
 
 </details>
+
+---
+
+**Test Steps:**
+
+1. Go to WooCommerce → Settings → Square.
+1. Set Sync Settings to Disabled.
+1. Verify the Order Fulfillment Sync setting is still visible and can be enabled.
+1. Enable Order Fulfillment Sync and click Save changes.
+1. Verify the setting persists after saving.
+1. Set Source of Record (SOR) to Square.
+1. Repeat steps 3–5.
+1. Set Source of Record (SOR) to WooCommerce.
+1. Repeat steps 3–5.
+1. Place a test order and confirm order sync works only when the Opt-in setting is enabled.
+1. Disable the setting and place another order to confirm sync does not occur.
+
+**Expected Results:**
+
+1. The Order Fulfillment Sync setting is visible even when Sync Settings are disabled.
+1. The setting can be enabled/disabled and persists after saving.
+1. With SOR = Square, order sync only works when Opt-in is enabled.
+1. With SOR = WooCommerce, order sync only works when Opt-in is enabled.
+1. When the setting is disabled, no order sync should occur regardless of SOR selection.
+
+<details>
+  <summary> Screenshot </summary>
+
+**SOR - Woo**
+<img width="3024" height="5242" alt="image" src="https://github.com/user-attachments/assets/5039620e-7f75-484c-97ad-f080d6958beb" />
+
+**SOR - Square**
+<img width="3024" height="5936" alt="image" src="https://github.com/user-attachments/assets/24f11741-5543-44d6-8cf9-41e793850f66" />
+
+**SOR - Disable**
+<img width="3024" height="4582" alt="image" src="https://github.com/user-attachments/assets/1f0234a5-dad5-4ca5-ad94-ca58c4615acf" />
+
+</details>
