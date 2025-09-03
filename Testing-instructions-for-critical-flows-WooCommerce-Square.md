@@ -1521,6 +1521,8 @@ https://github.com/user-attachments/assets/be403c32-b718-4ed7-965c-d5fa20a2990b
 
 ---
 
+### Order Fulfillment Sync Opt-in Setting
+
 **Test Steps:**
 
 1. Go to WooCommerce → Settings → Square.
