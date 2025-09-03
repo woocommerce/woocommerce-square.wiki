@@ -53,5 +53,7 @@
 | Merchant  | Guest user | Guest user Creation and Payment Processing via Cash app pay During Checkout | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#guest-user-creation-and-payment-processing-via-cash-app-pay-during-checkout)  |       |
 | Merchant  | Multiple Variations Support | Multiple Variations Support Square & Woo SOR | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#multiple-variations-support)  |       |
 | Merchant  | Attribute Values | Attribute Values Length & Count Validation with Square Sync | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#attribute-values-length--count-validation-with-square-sync)  |       |
+| Merchant  | Order Fulfillment Sync | Order Fulfillment Sync Opt-in Setting | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#order-fulfillment-sync-opt-in-setting)  |       |
+
 
 
