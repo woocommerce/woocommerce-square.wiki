@@ -1558,3 +1558,25 @@ https://github.com/user-attachments/assets/be403c32-b718-4ed7-965c-d5fa20a2990b
 <img width="3024" height="4582" alt="image" src="https://github.com/user-attachments/assets/1f0234a5-dad5-4ca5-ad94-ca58c4615acf" />
 
 </details>
+
+
+### Debug Mode
+
+**Test Step:**
+
+1.Login to WordPress as Admin.
+2.Navigate to WooCommerce → Settings → Square.
+3.Locate the Debug Mode setting.
+4.Click on the Debug Mode dropdown.
+5.Verify the available options.
+6. Perform a payment transaction (sandbox mode).
+
+**Expected Result:**
+When enabled, the selected option from the dropdown will determine what gets logged (API requests, responses, and errors) in the WooCommerce logs.
+
+<details>
+  <summary> Screenshot </summary>
+
+<img width="1371" height="788" alt="image" src="https://github.com/user-attachments/assets/9db8cd9a-ca9c-45cd-8d45-00a3b7dd2657" />
+
+</details>
