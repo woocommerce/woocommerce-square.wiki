@@ -1580,3 +1580,43 @@ When enabled, the selected option from the dropdown will determine what gets log
 <img width="1371" height="788" alt="image" src="https://github.com/user-attachments/assets/9db8cd9a-ca9c-45cd-8d45-00a3b7dd2657" />
 
 </details>
+
+
+---
+
+### Square Discount Codes (Coupons) [Phase 1] [PR #440](https://github.com/woocommerce/woocommerce-square/pull/440)
+
+**Pre-requisites**
+1. Connect WooCommerce Square using a Square account that has DISCOUNT_CODES_READ and DISCOUNT_CODES_WRITE scopes (otherwise an admin notice should appear instructing you to disconnect/reconnect).
+2. Create one valid Square discount code (e.g., 10% off) and one over-discount code that would make an order zero or less (e.g., 50% off).
+Note: Square discount code APIs are not available in the Square sandbox for this feature, so run this test using the Square Production connection. ([PR #440](https://github.com/woocommerce/woocommerce-square/pull/440))
+
+**Test Steps**
+1. Go to WooCommerce → Settings → Square.
+2. Find “Square Discount Codes” section and enable:
+3.Enable Square Discount Codes
+4. Process Square Discount Codes at checkout
+5. Click Save changes.
+6. Go to the Cart and apply the valid Square discount code (enter it in the coupon field and apply).
+7. Proceed to Checkout and ensure you’re paying with the Square payment gateway.
+8. Place the order successfully.
+9. Verify mutual exclusivity:
+- With the Square discount code applied, try applying a WooCommerce coupon.
+- Remove the Square discount code, then apply the WooCommerce coupon and confirm it works.
+- Re-apply the Square discount code and confirm WooCommerce coupon no longer applies.
+10. Verify zero-total rejection:
+- Remove the valid code and apply the over-discount code (the one that would make the total zero or less).
+- Confirm the code is rejected/removed and the cart total does not become zero/negative.
+(Optional) Disable Square Discount Codes in settings and repeat step 4–6 to confirm Square codes are not processed when the feature is off.
+(Optional) Add this filter to opt-out from Square coupon processing and repeat steps 4–6:
+
+`add_filter( 'woocommerce_square_enable_discount_codes', '__return_false' );`
+
+**Expected Results**
+
+1. The Square discount code is accepted only when Square codes are enabled in plugin settings.
+2. The discount amount calculated by Square is reflected in WooCommerce cart/checkout totals, and the order completes successfully.
+3. Square discount codes are mutually exclusive with WooCommerce coupons (only one type applies at a time).
+4. If a Square discount would make the order total zero or less, the code is rejected/removed, an error notice is shown, and the cart total remains unchanged.
+5. When Square Discount Codes are disabled (or the filter opts out), applying a Square discount code does not apply at checkout; WooCommerce coupons behave normally.
+
