@@ -55,6 +55,7 @@
 | Merchant  | Attribute Values | Attribute Values Length & Count Validation with Square Sync | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#attribute-values-length--count-validation-with-square-sync)  |       |
 | Merchant  | Order Fulfillment Sync | Order Fulfillment Sync Opt-in Setting | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#order-fulfillment-sync-opt-in-setting)  |       |
 | Merchant  | Debug Mode | Debug Mode Setting | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#debug-mode)  |       |
+| Merchant  | Square Coupon | Square Discount Codes (Coupons) [Phase 1] [PR #440](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#square-discount-codes-coupons-phase-1-pr-440)  |       |
 
 
 
