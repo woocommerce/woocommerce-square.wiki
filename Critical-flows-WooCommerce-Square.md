@@ -56,6 +56,7 @@
 | Merchant  | Order Fulfillment Sync | Order Fulfillment Sync Opt-in Setting | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#order-fulfillment-sync-opt-in-setting)  |       |
 | Merchant  | Debug Mode | Debug Mode Setting | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#debug-mode)  |       |
 | Merchant  | Square Coupon | Square Discount Codes (Coupons) [Phase 1] | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#square-discount-codes-coupons-phase-1-pr-440)  |       |
+| Merchant  | Square sycn | Prevent Square sync errors from interrupting checkout and refunds for orders paid via other gateways | [Refer](https://github.com/woocommerce/woocommerce-square/wiki/Testing-instructions-for-critical-flows-WooCommerce-Square#prevent-square-sync-errors-from-interrupting-checkout-and-refunds-for-orders-paid-via-other-gateways)  |       |
 
 
 
