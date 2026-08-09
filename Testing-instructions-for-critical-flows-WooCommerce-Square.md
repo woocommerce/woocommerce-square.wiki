@@ -1620,3 +1620,76 @@ Note: Square discount code APIs are not available in the Square sandbox for this
 4. If a Square discount would make the order total zero or less, the code is rejected/removed, an error notice is shown, and the cart total remains unchanged.
 5. When Square Discount Codes are disabled (or the filter opts out), applying a Square discount code does not apply at checkout; WooCommerce coupons behave normally.
 
+---
+
+# Prevent Square sync errors from interrupting checkout and refunds for orders paid via other gateways
+
+**Feature area:** WooCommerce Square — Inventory Sync
+**Related:** [SQUARE-167](https://linear.app/a8c/issue/SQUARE-167/sync-error-interrupting-payment-flow)
+
+---
+
+## TC-1: Checkout completes even if Square inventory sync fails
+
+**Preconditions:**
+- Site connected to a Square account
+- Square set as System of Record, Inventory Sync enabled
+- A simple product synced with Square, with stock available, but its Square link is broken/invalid
+
+**Steps:**
+1. Add the product to the cart
+2. Go to checkout and pay using any non-Square payment method (e.g. Cash on Delivery, WooPayments, etc.)
+3. Complete the order
+
+**Expected Result:**
+- Checkout completes successfully with no errors shown to the customer
+- Order status is **Processing**
+- In WooCommerce > Status > Logs (square source), a log line appears starting with:
+  `Square inventory sync failed for order from other gateway`
+- The order itself is not affected — it is not marked as Failed
+
+
+## TC-2: Refund completes even if Square inventory sync fails
+
+**Preconditions:**
+- An existing order (created as in TC-1) with a broken Square link on the product, paid via a non-Square method
+
+**Steps:**
+1. Open the order in WP Admin
+2. Refund the item and check "Restock refunded items"
+3. Submit the refund
+
+**Expected Result:**
+- The refund completes successfully and stays attached to the order (it is not lost or deleted)
+- Order status updates to Refunded
+- Stock is restocked
+- In WooCommerce > Status > Logs (square source), a log line appears starting with:
+  `Square inventory sync failed for refund`
+
+
+## TC-3: Square-paid orders are unaffected
+
+**Preconditions:**
+- A simple product correctly synced with Square (valid Square link), with stock available
+
+**Steps:**
+1. Add the product to the cart
+2. Go to checkout and pay using the **Square** payment method (Credit Card)
+3. Complete the order
+
+**Expected Result:**
+- Checkout completes successfully with no errors
+- Order status is **Processing**
+- Order notes show a successful Square payment (Square Order ID, charge approved)
+- Stock is reduced by the correct amount
+- No sync-failure log lines appear for this order
+
+
+## Notes 
+
+- To simulate a broken Square link on a product (for TC-1 and TC-2), run:
+`wp post meta update <product_id> _square_item_variation_id BROKENID123456789012345678`
+
+- To fix the link again (for TC-3), either delete that meta value and re-sync the product, or use a different product that was never broken.
+
+---
