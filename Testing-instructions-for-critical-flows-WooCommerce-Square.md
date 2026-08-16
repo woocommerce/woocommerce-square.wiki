@@ -1592,7 +1592,7 @@ When enabled, the selected option from the dropdown will determine what gets log
 Note: Square discount code APIs are not available in the Square sandbox for this feature, so run this test using the Square Production connection. ([PR #440](https://github.com/woocommerce/woocommerce-square/pull/440))
 
 **Test Steps**
-1. Go to WooCommerce → Settings → Square.
+1. Go to WooCommerce > Settings > Square.
 2. Find “Square Discount Codes” section and enable:
 3.Enable Square Discount Codes
 4. Process Square Discount Codes at checkout
@@ -1624,7 +1624,7 @@ Note: Square discount code APIs are not available in the Square sandbox for this
 
 # Prevent Square sync errors from interrupting checkout and refunds for orders paid via other gateways
 
-**Feature area:** WooCommerce Square — Inventory Sync
+**Feature area:** WooCommerce Square - Inventory Sync
 **Related:** [SQUARE-167](https://linear.app/a8c/issue/SQUARE-167/sync-error-interrupting-payment-flow)
 
 ---
